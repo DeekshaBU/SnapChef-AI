@@ -1,0 +1,2 @@
+# SnapChef AI — local demo
+Extract all files into the project root alongside your notebooks. Use the same Python environment as Phase 7. Install Streamlit with `python -m pip install streamlit`. Ensure `.env` contains OPENAI_API_KEY. Launch `python -m streamlit run app.py`. Existing data/processed and vector_store files are required. Images are sent to OpenAI on Generate; cached responses are stored locally in outputs/phase8_cache. Do not commit .env or private images/caches. Local demo only; no public deployment or authentication.

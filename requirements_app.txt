@@ -1,0 +1,12 @@
+streamlit
+openai
+python-dotenv
+pillow
+pydantic
+numpy
+pandas
+torch
+faiss-cpu
+sentence-transformers
+rank-bm25
+langgraph
