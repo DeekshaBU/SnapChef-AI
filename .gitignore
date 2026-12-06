@@ -1,0 +1,29 @@
+# API credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Dataset and generated artifacts
+data/
+vector_store/
+models/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Model artifacts
+*.npy
+*.faiss
+*.safetensors
+*.pt
